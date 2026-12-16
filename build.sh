@@ -257,6 +257,7 @@ if [ "$SETFCAP" != "1" ]; then
 	export CAPSH_ARG="--drop=cap_setfcap"
 fi
 
+rm -rf "${WORK_DIR}"
 mkdir -p "${WORK_DIR}"
 unset ARCH_TEST_DIR
 trap term EXIT INT TERM
